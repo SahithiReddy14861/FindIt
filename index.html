@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindIt - Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">FindIt</h1>
+
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">Browse Items</a>
+                <a href="#">About</a>
+            </div>
+
+            <button class="report-btn">Report Item</button>
+        </nav>
+    </header>
+    
+    <section class="search-section">
+
+        <h2>Find Your Lost Item</h2>
+
+        <p>Search for items lost on campus</p>
+
+        <div class="search-container">
+
+            <input type="text" id="searchInput" placeholder="Enter item name">
+
+            <select id="category">
+                <option value="">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Books">Books</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <button id="searchBtn">Search</button>
+
+        </div>
+
+    </section>
+
+    <section class="items-section">
+
+        <h2>Recent Items</h2>
+
+        <div class="items-container">
+
+            <div class="item-card">
+                <h3>Laptop</h3>
+                <p>Category: Electronics</p>
+                <span>Lost</span>
+                <button class="view-btn" onclick="showDetails('Laptop')">View Details</button>
+
+            </div>
+
+            <div class="item-card">
+                <h3>Water Bottle</h3>
+                <p>Category: Accessories</p>
+                <span>Found</span>
+                <button class="view-btn" onclick="showDetails('Water Bottle')">View Details</button>
+            </div>
+
+            <div class="item-card">
+                <h3>Notebook</h3>
+                <p>Category: Books</p>
+                <span>Lost</span>
+                <button class="view-btn" onclick="showDetails('Notebook')">View Details</button>
+            </div>
+
+            <div class="item-card">
+                <h3>Headphones</h3>
+                <p>Category: Electronics</p>
+                <span>Found</span>
+                <button class="view-btn" onclick="showDetails('Headphones')">View Details</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <div id="details"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
